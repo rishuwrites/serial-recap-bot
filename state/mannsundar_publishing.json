@@ -516,5 +516,19 @@
     },
     "source_episode": "1809",
     "updated_at": "2026-12-05T18:56:05+00:00"
+  },
+  "LKFArTlbwpM": {
+    "source_video_id": "LKFArTlbwpM",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-06T18:48:41+00:00",
+        "media_id": "zs_-koi8ZaM",
+        "error": ""
+      }
+    },
+    "source_episode": "1810",
+    "updated_at": "2026-12-06T18:48:41+00:00"
   }
 }
