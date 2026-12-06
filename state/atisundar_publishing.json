@@ -544,5 +544,19 @@
     },
     "source_episode": "1230",
     "updated_at": "2026-12-05T18:47:36+00:00"
+  },
+  "eoqjlptxjrc": {
+    "source_video_id": "eoqjlptxjrc",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-06T18:50:12+00:00",
+        "media_id": "SejUsa8Estc",
+        "error": ""
+      }
+    },
+    "source_episode": "1231",
+    "updated_at": "2026-12-06T18:50:12+00:00"
   }
 }
