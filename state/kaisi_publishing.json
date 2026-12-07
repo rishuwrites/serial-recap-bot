@@ -474,5 +474,19 @@
     },
     "source_episode": "132",
     "updated_at": "2026-12-05T18:47:15+00:00"
+  },
+  "ms3k8Y91Vtg": {
+    "source_video_id": "ms3k8Y91Vtg",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-07T18:57:30+00:00",
+        "media_id": "tzkO1-TjmU4",
+        "error": ""
+      }
+    },
+    "source_episode": "133",
+    "updated_at": "2026-12-07T18:57:30+00:00"
   }
 }
