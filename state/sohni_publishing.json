@@ -474,5 +474,19 @@
     },
     "source_episode": "54",
     "updated_at": "2026-12-05T18:47:33+00:00"
+  },
+  "GlSDmGa-3yo": {
+    "source_video_id": "GlSDmGa-3yo",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-07T18:51:04+00:00",
+        "media_id": "9YVpuXea9pw",
+        "error": ""
+      }
+    },
+    "source_episode": "55",
+    "updated_at": "2026-12-07T18:51:04+00:00"
   }
 }
