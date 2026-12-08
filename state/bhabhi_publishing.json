@@ -516,5 +516,19 @@
     },
     "source_episode": "85",
     "updated_at": "2026-12-07T18:57:50+00:00"
+  },
+  "oVlR4mth2jA": {
+    "source_video_id": "oVlR4mth2jA",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-08T18:59:59+00:00",
+        "media_id": "9Eu_4QtFsac",
+        "error": ""
+      }
+    },
+    "source_episode": "86",
+    "updated_at": "2026-12-08T18:59:59+00:00"
   }
 }
