@@ -544,5 +544,19 @@
     },
     "source_episode": "1811",
     "updated_at": "2026-12-07T19:01:03+00:00"
+  },
+  "rZEV_MQtnUc": {
+    "source_video_id": "rZEV_MQtnUc",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-08T18:49:02+00:00",
+        "media_id": "Ls1HJ5FhKcg",
+        "error": ""
+      }
+    },
+    "source_episode": "1812",
+    "updated_at": "2026-12-08T18:49:02+00:00"
   }
 }
