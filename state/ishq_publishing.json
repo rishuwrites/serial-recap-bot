@@ -474,5 +474,19 @@
     },
     "source_episode": "272",
     "updated_at": "2026-12-08T18:58:47+00:00"
+  },
+  "E364_HD4sNg": {
+    "source_video_id": "E364_HD4sNg",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-09T18:47:08+00:00",
+        "media_id": "l8xJ_zbbFJ4",
+        "error": ""
+      }
+    },
+    "source_episode": "273",
+    "updated_at": "2026-12-09T18:47:08+00:00"
   }
 }
