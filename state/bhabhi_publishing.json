@@ -530,5 +530,19 @@
     },
     "source_episode": "86",
     "updated_at": "2026-12-08T18:59:59+00:00"
+  },
+  "DZgCmrgolHU": {
+    "source_video_id": "DZgCmrgolHU",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-09T18:45:53+00:00",
+        "media_id": "ypVlrQ8ktwE",
+        "error": ""
+      }
+    },
+    "source_episode": "87",
+    "updated_at": "2026-12-09T18:45:53+00:00"
   }
 }
