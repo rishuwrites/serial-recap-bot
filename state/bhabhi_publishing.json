@@ -544,5 +544,19 @@
     },
     "source_episode": "87",
     "updated_at": "2026-12-09T18:45:53+00:00"
+  },
+  "NwqGbsLP7Y8": {
+    "source_video_id": "NwqGbsLP7Y8",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-10T18:44:51+00:00",
+        "media_id": "ZwGFKTbR25c",
+        "error": ""
+      }
+    },
+    "source_episode": "88",
+    "updated_at": "2026-12-10T18:44:51+00:00"
   }
 }
