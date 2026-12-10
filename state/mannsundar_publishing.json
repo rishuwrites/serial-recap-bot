@@ -572,5 +572,19 @@
     },
     "source_episode": "1813",
     "updated_at": "2026-12-09T18:49:05+00:00"
+  },
+  "3UYox_S2E7I": {
+    "source_video_id": "3UYox_S2E7I",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-10T18:50:26+00:00",
+        "media_id": "luNqFrw-qaw",
+        "error": ""
+      }
+    },
+    "source_episode": "1814",
+    "updated_at": "2026-12-10T18:50:26+00:00"
   }
 }
