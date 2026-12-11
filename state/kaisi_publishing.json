@@ -530,5 +530,19 @@
     },
     "source_episode": "136",
     "updated_at": "2026-12-10T18:43:45+00:00"
+  },
+  "O7fDEs5c-z0": {
+    "source_video_id": "O7fDEs5c-z0",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-11T18:46:01+00:00",
+        "media_id": "sy0UBf_IdZk",
+        "error": ""
+      }
+    },
+    "source_episode": "137",
+    "updated_at": "2026-12-11T18:46:01+00:00"
   }
 }
