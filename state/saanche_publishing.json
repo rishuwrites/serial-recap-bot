@@ -306,5 +306,19 @@
     },
     "source_episode": "34",
     "updated_at": "2026-12-10T18:48:53+00:00"
+  },
+  "pOkXYpFHruY": {
+    "source_video_id": "pOkXYpFHruY",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-11T18:44:19+00:00",
+        "media_id": "GptmGjTDqgM",
+        "error": ""
+      }
+    },
+    "source_episode": "35",
+    "updated_at": "2026-12-11T18:44:19+00:00"
   }
 }
