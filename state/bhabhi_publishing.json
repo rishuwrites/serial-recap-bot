@@ -572,5 +572,19 @@
     },
     "source_episode": "89",
     "updated_at": "2026-12-11T18:45:08+00:00"
+  },
+  "kCDpFrKp8ns": {
+    "source_video_id": "kCDpFrKp8ns",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-12T18:42:46+00:00",
+        "media_id": "F0gchxtFbCM",
+        "error": ""
+      }
+    },
+    "source_episode": "90",
+    "updated_at": "2026-12-12T18:42:46+00:00"
   }
 }
