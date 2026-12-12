@@ -600,5 +600,19 @@
     },
     "source_episode": "1815",
     "updated_at": "2026-12-11T18:49:16+00:00"
+  },
+  "LmIMOlDboTQ": {
+    "source_video_id": "LmIMOlDboTQ",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-12T18:52:30+00:00",
+        "media_id": "ZsIufgkjXZo",
+        "error": ""
+      }
+    },
+    "source_episode": "1816",
+    "updated_at": "2026-12-12T18:52:30+00:00"
   }
 }
