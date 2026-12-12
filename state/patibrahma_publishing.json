@@ -544,5 +544,19 @@
     },
     "source_episode": "491",
     "updated_at": "2026-12-11T18:50:31+00:00"
+  },
+  "Li0T-B72wkw": {
+    "source_video_id": "Li0T-B72wkw",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-12T18:44:22+00:00",
+        "media_id": "b_Wcp2WSJCg",
+        "error": ""
+      }
+    },
+    "source_episode": "492",
+    "updated_at": "2026-12-12T18:44:22+00:00"
   }
 }
