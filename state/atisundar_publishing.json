@@ -614,5 +614,19 @@
     },
     "source_episode": "1236",
     "updated_at": "2026-12-11T18:46:41+00:00"
+  },
+  "YOUgrcql46U": {
+    "source_video_id": "YOUgrcql46U",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-12T18:51:37+00:00",
+        "media_id": "z_QyxZUONQg",
+        "error": ""
+      }
+    },
+    "source_episode": "1237",
+    "updated_at": "2026-12-12T18:51:37+00:00"
   }
 }
