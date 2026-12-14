@@ -614,5 +614,19 @@
     },
     "source_episode": "424",
     "updated_at": "2026-12-13T18:47:29+00:00"
+  },
+  "oIdoxxOMkNk": {
+    "source_video_id": "oIdoxxOMkNk",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-14T18:50:02+00:00",
+        "media_id": "JUeK6wByVMY",
+        "error": ""
+      }
+    },
+    "source_episode": "425",
+    "updated_at": "2026-12-14T18:50:02+00:00"
   }
 }
