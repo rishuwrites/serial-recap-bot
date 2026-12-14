@@ -558,5 +558,19 @@
     },
     "source_episode": "138",
     "updated_at": "2026-12-12T18:42:58+00:00"
+  },
+  "bhl4M8ONvLs": {
+    "source_video_id": "bhl4M8ONvLs",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-14T18:52:44+00:00",
+        "media_id": "eKIdLzjQ060",
+        "error": ""
+      }
+    },
+    "source_episode": "139",
+    "updated_at": "2026-12-14T18:52:44+00:00"
   }
 }
