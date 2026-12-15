@@ -572,5 +572,19 @@
     },
     "source_episode": "139",
     "updated_at": "2026-12-14T18:52:44+00:00"
+  },
+  "yPiJ144z_MU": {
+    "source_video_id": "yPiJ144z_MU",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-15T18:49:35+00:00",
+        "media_id": "inDBERYxG2g",
+        "error": ""
+      }
+    },
+    "source_episode": "140",
+    "updated_at": "2026-12-15T18:49:35+00:00"
   }
 }
