@@ -586,5 +586,19 @@
     },
     "source_episode": "140",
     "updated_at": "2026-12-15T18:49:35+00:00"
+  },
+  "P-1Z6iTq03I": {
+    "source_video_id": "P-1Z6iTq03I",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-16T18:45:50+00:00",
+        "media_id": "raIRCvm6CZE",
+        "error": ""
+      }
+    },
+    "source_episode": "141",
+    "updated_at": "2026-12-16T18:45:50+00:00"
   }
 }
