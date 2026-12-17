@@ -642,5 +642,19 @@
     },
     "source_episode": "426",
     "updated_at": "2026-12-15T18:47:58+00:00"
+  },
+  "ks-bnIBffVg": {
+    "source_video_id": "ks-bnIBffVg",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-17T18:51:32+00:00",
+        "media_id": "qDNVAabjBI4",
+        "error": ""
+      }
+    },
+    "source_episode": "428",
+    "updated_at": "2026-12-17T18:51:32+00:00"
   }
 }
