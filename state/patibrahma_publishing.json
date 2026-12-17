@@ -586,5 +586,19 @@
     },
     "source_episode": "495",
     "updated_at": "2026-12-16T18:46:32+00:00"
+  },
+  "QC3a__BcoAc": {
+    "source_video_id": "QC3a__BcoAc",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-17T18:48:19+00:00",
+        "media_id": "eZKQszQNGEk",
+        "error": ""
+      }
+    },
+    "source_episode": "496",
+    "updated_at": "2026-12-17T18:48:19+00:00"
   }
 }
