@@ -670,5 +670,19 @@
     },
     "source_episode": "1820",
     "updated_at": "2026-12-16T18:45:21+00:00"
+  },
+  "_zaBIxUJE20": {
+    "source_video_id": "_zaBIxUJE20",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-17T18:47:43+00:00",
+        "media_id": "Xk4cQHEoen4",
+        "error": ""
+      }
+    },
+    "source_episode": "1821",
+    "updated_at": "2026-12-17T18:47:43+00:00"
   }
 }
