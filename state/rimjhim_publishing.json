@@ -656,5 +656,19 @@
     },
     "source_episode": "428",
     "updated_at": "2026-12-17T18:51:32+00:00"
+  },
+  "snKSa35VO_E": {
+    "source_video_id": "snKSa35VO_E",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-18T18:46:52+00:00",
+        "media_id": "5in9gIL_L34",
+        "error": ""
+      }
+    },
+    "source_episode": "429",
+    "updated_at": "2026-12-18T18:46:52+00:00"
   }
 }
