@@ -600,5 +600,19 @@
     },
     "source_episode": "496",
     "updated_at": "2026-12-17T18:48:19+00:00"
+  },
+  "G-Rsplk8nr4": {
+    "source_video_id": "G-Rsplk8nr4",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-18T18:56:12+00:00",
+        "media_id": "i-socnegp1g",
+        "error": ""
+      }
+    },
+    "source_episode": "497",
+    "updated_at": "2026-12-18T18:56:12+00:00"
   }
 }
