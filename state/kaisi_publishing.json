@@ -614,5 +614,19 @@
     },
     "source_episode": "142",
     "updated_at": "2026-12-17T18:48:13+00:00"
+  },
+  "ObCe7CC0P-c": {
+    "source_video_id": "ObCe7CC0P-c",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-18T18:48:00+00:00",
+        "media_id": "RKyi6eLWuxU",
+        "error": ""
+      }
+    },
+    "source_episode": "143",
+    "updated_at": "2026-12-18T18:48:00+00:00"
   }
 }
