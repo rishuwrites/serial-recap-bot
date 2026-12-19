@@ -670,5 +670,19 @@
     },
     "source_episode": "429",
     "updated_at": "2026-12-18T18:46:52+00:00"
+  },
+  "h08PD844pmo": {
+    "source_video_id": "h08PD844pmo",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-19T18:46:28+00:00",
+        "media_id": "mfBhWVSW9Wg",
+        "error": ""
+      }
+    },
+    "source_episode": "430",
+    "updated_at": "2026-12-19T18:46:28+00:00"
   }
 }
