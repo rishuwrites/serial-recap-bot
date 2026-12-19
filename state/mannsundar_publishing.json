@@ -698,5 +698,19 @@
     },
     "source_episode": "1822",
     "updated_at": "2026-12-18T18:52:59+00:00"
+  },
+  "eq31NfFs5uY": {
+    "source_video_id": "eq31NfFs5uY",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-19T18:44:36+00:00",
+        "media_id": "tPPxS2_eTsk",
+        "error": ""
+      }
+    },
+    "source_episode": "1823",
+    "updated_at": "2026-12-19T18:44:36+00:00"
   }
 }
