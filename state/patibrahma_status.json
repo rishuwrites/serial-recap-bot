@@ -1,12 +1,12 @@
 {
   "show": "patibrahma",
-  "status": "success",
-  "date_ist": "2026-12-20",
-  "timestamp_ist": "2026-12-20 00:16:47 IST",
-  "source_video_id": "u_-eqvAKmbU",
-  "source_episode": "498",
-  "target_episode": "500",
-  "youtube_video_id": "CIRJLCQic54",
+  "status": "no_new_episode",
+  "date_ist": "2026-12-21",
+  "timestamp_ist": "2026-12-21 00:31:03 IST",
+  "source_video_id": "",
+  "source_episode": "",
+  "target_episode": "",
+  "youtube_video_id": "",
   "error": "",
-  "log_tail": ""
+  "log_tail": "== Pati Brahmachari | slot=15:00 IST | test=False | upload=True | publish_now=False\n1/7 find episode\n   uploads via RSS: 15\n   total uploads scanned (RSS + OAuth/API): 15\n   no new unseen full episode for this show right now\n"
 }
