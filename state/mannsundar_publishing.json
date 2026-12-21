@@ -726,5 +726,19 @@
     },
     "source_episode": "1824",
     "updated_at": "2026-12-20T19:28:11+00:00"
+  },
+  "vPJpX28qrWM": {
+    "source_video_id": "vPJpX28qrWM",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-21T18:48:26+00:00",
+        "media_id": "EjB_KnkJrSY",
+        "error": ""
+      }
+    },
+    "source_episode": "1825",
+    "updated_at": "2026-12-21T18:48:26+00:00"
   }
 }
