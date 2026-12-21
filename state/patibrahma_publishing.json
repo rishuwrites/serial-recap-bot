@@ -628,5 +628,19 @@
     },
     "source_episode": "498",
     "updated_at": "2026-12-19T18:46:47+00:00"
+  },
+  "GBGyuiPmJq4": {
+    "source_video_id": "GBGyuiPmJq4",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-21T18:47:46+00:00",
+        "media_id": "RXRbzkaH6iU",
+        "error": ""
+      }
+    },
+    "source_episode": "499",
+    "updated_at": "2026-12-21T18:47:46+00:00"
   }
 }
