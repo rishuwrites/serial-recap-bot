@@ -726,5 +726,19 @@
     },
     "source_episode": "433",
     "updated_at": "2026-12-22T18:45:50+00:00"
+  },
+  "Se59XkxI3UI": {
+    "source_video_id": "Se59XkxI3UI",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-23T19:01:13+00:00",
+        "media_id": "VLsDB03M3LM",
+        "error": ""
+      }
+    },
+    "source_episode": "434",
+    "updated_at": "2026-12-23T19:01:13+00:00"
   }
 }
