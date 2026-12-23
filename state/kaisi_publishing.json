@@ -670,5 +670,19 @@
     },
     "source_episode": "146",
     "updated_at": "2026-12-22T18:44:44+00:00"
+  },
+  "sCzmCMXMXeU": {
+    "source_video_id": "sCzmCMXMXeU",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-23T19:07:12+00:00",
+        "media_id": "vHVFhQGQTHU",
+        "error": ""
+      }
+    },
+    "source_episode": "147",
+    "updated_at": "2026-12-23T19:07:12+00:00"
   }
 }
