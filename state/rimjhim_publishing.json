@@ -740,5 +740,19 @@
     },
     "source_episode": "434",
     "updated_at": "2026-12-23T19:01:13+00:00"
+  },
+  "nl46qbtaLAc": {
+    "source_video_id": "nl46qbtaLAc",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-24T18:53:14+00:00",
+        "media_id": "Vn0nNbYdL8I",
+        "error": ""
+      }
+    },
+    "source_episode": "435",
+    "updated_at": "2026-12-24T18:53:14+00:00"
   }
 }
