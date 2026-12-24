@@ -712,5 +712,19 @@
     },
     "source_episode": "99",
     "updated_at": "2026-12-23T18:48:55+00:00"
+  },
+  "SNPatJ2zvk8": {
+    "source_video_id": "SNPatJ2zvk8",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-24T18:47:30+00:00",
+        "media_id": "b2B-qwhSYH0",
+        "error": ""
+      }
+    },
+    "source_episode": "100",
+    "updated_at": "2026-12-24T18:47:30+00:00"
   }
 }
