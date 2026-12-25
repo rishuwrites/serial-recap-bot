@@ -782,5 +782,19 @@
     },
     "source_episode": "1828",
     "updated_at": "2026-12-24T18:45:35+00:00"
+  },
+  "Ixd5tqxnZYw": {
+    "source_video_id": "Ixd5tqxnZYw",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-25T18:46:42+00:00",
+        "media_id": "ELPrMi_noSk",
+        "error": ""
+      }
+    },
+    "source_episode": "1829",
+    "updated_at": "2026-12-25T18:46:42+00:00"
   }
 }
