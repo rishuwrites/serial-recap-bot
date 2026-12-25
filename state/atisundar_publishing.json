@@ -796,5 +796,19 @@
     },
     "source_episode": "1249",
     "updated_at": "2026-12-24T18:47:14+00:00"
+  },
+  "JOCQAS1jipw": {
+    "source_video_id": "JOCQAS1jipw",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-25T18:47:59+00:00",
+        "media_id": "V6LssPO-Nhk",
+        "error": ""
+      }
+    },
+    "source_episode": "1250",
+    "updated_at": "2026-12-25T18:47:59+00:00"
   }
 }
