@@ -698,5 +698,19 @@
     },
     "source_episode": "148",
     "updated_at": "2026-12-24T18:45:53+00:00"
+  },
+  "2T6goASuOus": {
+    "source_video_id": "2T6goASuOus",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-25T18:48:42+00:00",
+        "media_id": "rXvKd4eCnPk",
+        "error": ""
+      }
+    },
+    "source_episode": "149",
+    "updated_at": "2026-12-25T18:48:42+00:00"
   }
 }
