@@ -740,5 +740,19 @@
     },
     "source_episode": "101",
     "updated_at": "2026-12-25T18:48:55+00:00"
+  },
+  "FUVFAmXKkQ4": {
+    "source_video_id": "FUVFAmXKkQ4",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-26T18:48:41+00:00",
+        "media_id": "L60ljA3whB4",
+        "error": ""
+      }
+    },
+    "source_episode": "102",
+    "updated_at": "2026-12-26T18:48:41+00:00"
   }
 }
