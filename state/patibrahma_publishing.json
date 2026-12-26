@@ -698,5 +698,19 @@
     },
     "source_episode": "503",
     "updated_at": "2026-12-25T18:45:46+00:00"
+  },
+  "fhh-vYeaAUA": {
+    "source_video_id": "fhh-vYeaAUA",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-26T19:01:32+00:00",
+        "media_id": "4Sts6HBXjkU",
+        "error": ""
+      }
+    },
+    "source_episode": "504",
+    "updated_at": "2026-12-26T19:01:32+00:00"
   }
 }
