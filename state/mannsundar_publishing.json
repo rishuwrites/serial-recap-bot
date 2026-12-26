@@ -796,5 +796,19 @@
     },
     "source_episode": "1829",
     "updated_at": "2026-12-25T18:46:42+00:00"
+  },
+  "lnNqjkydaBo": {
+    "source_video_id": "lnNqjkydaBo",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-26T18:48:32+00:00",
+        "media_id": "H4a3krZxvpI",
+        "error": ""
+      }
+    },
+    "source_episode": "1830",
+    "updated_at": "2026-12-26T18:48:32+00:00"
   }
 }
