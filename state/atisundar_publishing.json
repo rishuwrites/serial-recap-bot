@@ -810,5 +810,19 @@
     },
     "source_episode": "1250",
     "updated_at": "2026-12-25T18:47:59+00:00"
+  },
+  "ZIDq-rOyyG0": {
+    "source_video_id": "ZIDq-rOyyG0",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-26T18:53:55+00:00",
+        "media_id": "lIYz_RzgySc",
+        "error": ""
+      }
+    },
+    "source_episode": "1251",
+    "updated_at": "2026-12-26T18:53:55+00:00"
   }
 }
