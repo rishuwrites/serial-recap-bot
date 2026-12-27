@@ -782,5 +782,19 @@
     },
     "source_episode": "437",
     "updated_at": "2026-12-26T18:50:30+00:00"
+  },
+  "TxFoKu0gqhg": {
+    "source_video_id": "TxFoKu0gqhg",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-27T18:49:28+00:00",
+        "media_id": "YLeyjioF0SE",
+        "error": ""
+      }
+    },
+    "source_episode": "438",
+    "updated_at": "2026-12-27T18:49:28+00:00"
   }
 }
