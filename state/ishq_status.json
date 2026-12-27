@@ -1,12 +1,12 @@
 {
   "show": "ishq",
-  "status": "success",
-  "date_ist": "2026-12-27",
-  "timestamp_ist": "2026-12-27 00:25:19 IST",
-  "source_video_id": "q-P8Y_58smU",
-  "source_episode": "288",
-  "target_episode": "290",
-  "youtube_video_id": "OHJ08IFfSkU",
+  "status": "no_new_episode",
+  "date_ist": "2026-12-28",
+  "timestamp_ist": "2026-12-28 00:04:53 IST",
+  "source_video_id": "",
+  "source_episode": "",
+  "target_episode": "",
+  "youtube_video_id": "",
   "error": "",
-  "log_tail": ""
+  "log_tail": "== Ishq Junooni | slot=16:00 IST | test=False | upload=True | publish_now=False\n1/7 find episode\n   uploads via RSS: 15\n   total uploads scanned (RSS + OAuth/API): 15\n   no new unseen full episode for this show right now\n"
 }
