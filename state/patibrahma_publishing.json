@@ -712,5 +712,19 @@
     },
     "source_episode": "504",
     "updated_at": "2026-12-26T19:01:32+00:00"
+  },
+  "eiRb1WKMods": {
+    "source_video_id": "eiRb1WKMods",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-28T18:46:13+00:00",
+        "media_id": "I2XNPvzFhtU",
+        "error": ""
+      }
+    },
+    "source_episode": "505",
+    "updated_at": "2026-12-28T18:46:13+00:00"
   }
 }
