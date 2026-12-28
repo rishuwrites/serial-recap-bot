@@ -754,5 +754,19 @@
     },
     "source_episode": "102",
     "updated_at": "2026-12-26T18:48:41+00:00"
+  },
+  "vHgqEVpZuw4": {
+    "source_video_id": "vHgqEVpZuw4",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-28T18:50:18+00:00",
+        "media_id": "JPMOgEMpZS0",
+        "error": ""
+      }
+    },
+    "source_episode": "103",
+    "updated_at": "2026-12-28T18:50:18+00:00"
   }
 }
