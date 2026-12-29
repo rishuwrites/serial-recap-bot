@@ -810,5 +810,19 @@
     },
     "source_episode": "439",
     "updated_at": "2026-12-28T18:47:52+00:00"
+  },
+  "YuxZOk6H2eU": {
+    "source_video_id": "YuxZOk6H2eU",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-29T18:46:38+00:00",
+        "media_id": "QDPEyy_wdaQ",
+        "error": ""
+      }
+    },
+    "source_episode": "440",
+    "updated_at": "2026-12-29T18:46:38+00:00"
   }
 }
