@@ -838,5 +838,19 @@
     },
     "source_episode": "442",
     "updated_at": "2026-12-31T18:49:30+00:00"
+  },
+  "A10-XjHI0IY": {
+    "source_video_id": "A10-XjHI0IY",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2027-01-01T18:48:17+00:00",
+        "media_id": "9NCJ52_3TgE",
+        "error": ""
+      }
+    },
+    "source_episode": "443",
+    "updated_at": "2027-01-01T18:48:17+00:00"
   }
 }
